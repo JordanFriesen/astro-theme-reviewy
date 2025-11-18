@@ -1,0 +1,9 @@
+{
+    "$schema": "https://astro-docs-3.0.0.s3.amazonaws.com/schema.json",
+    "title": "Lumina",
+    "description": "Clean modern Astro theme",
+    "tags": ["blog", "portfolio"],
+    "stars": 0,
+    "deployUrl": "https://astro.new",
+    "demoUrl": "https://your-demo-url.com"
+  }
